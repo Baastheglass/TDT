@@ -1,1 +1,4 @@
 env/
+AI_Human.csv
+tdt_model.pkl
+*.pyc
