@@ -83,7 +83,7 @@ probabilities = detector.predict_proba(batch_texts)
 
 for i, (text, pred, prob) in enumerate(zip(batch_texts, predictions, probabilities)):
     label = "Human" if pred == 0 else "AI-Generated"
-    confidence = prob[pred]
+    confidence = prob[int(pred)]
     
     print(f"\nText {i+1}:")
     print(f"Preview: {text.strip()[:80]}...")
